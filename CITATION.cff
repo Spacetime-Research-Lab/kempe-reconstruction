@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+type: software
+title: "Graph reconstruction from Kempe swaps in Lean 4"
+message: >-
+  To cite the Lean formalization, use the metadata below and include the
+  commit you checked. For Theorem 1.1, please also cite the Hexagon preprint
+  listed in the references.
+authors:
+  - given-names: Maxim
+    family-names: Tverdov
+    orcid: "https://orcid.org/0009-0007-7983-6175"
+version: "0.1.0"
+date-released: "2026-12-30"
+license: Apache-2.0
+repository-code: "https://github.com/Spacetime-Research-Lab/kempe-reconstruction"
+url: "https://github.com/Spacetime-Research-Lab/kempe-reconstruction"
+abstract: >-
+  Lean 4 proofs of graph reconstruction from Kempe swaps with one spare
+  colour and of a subsequent clique criterion for competing graphs without
+  a spare colour. The criterion extends the result in the linked preprint.
+keywords:
+  - graph theory
+  - graph colouring
+  - Kempe swaps
+  - graph reconstruction
+  - Lean 4
+references:
+  - type: generic
+    title: "Reconstructing a graph from Kempe swaps with one spare colour"
+    authors:
+      - given-names: Maxim
+        family-names: Tverdov
+        orcid: "https://orcid.org/0009-0007-7983-6175"
+    year: 2026
+    date-published: "2026-12-29"
+    notes: "Hexagon preprint hexagon:2612.11655v1"
+    url: "https://hexagonmath.org/2612.11655v1"
