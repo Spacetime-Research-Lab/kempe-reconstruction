@@ -51,3 +51,9 @@ Maxim Tverdov initiated and coordinated the investigation. OpenAI ChatGPT and Co
 The starting question is Question 1.6 in [Berthe et al., *Determining a graph from its reconfiguration graph*](https://arxiv.org/abs/2504.19783). Theorem 1.1 and the subsequent extension have different hypotheses on the competing graph, as stated above.
 
 For a reproduction issue, include the commit, operating system, output of `lean --version` and the first failing command. Remove private paths or credentials from logs before sharing them.
+
+## License and citation
+
+The original code and documentation in this repository are licensed under the [Apache License 2.0](LICENSE). The [Hexagon preprint](https://hexagonmath.org/2612.11655v1) retains its HEX 1.0 license. Dependencies retain their own licenses.
+
+To cite the formalization, use [CITATION.cff](CITATION.cff) and include the commit hash you checked. For Theorem 1.1, please also cite [Maxim Tverdov, *Reconstructing a graph from Kempe swaps with one spare colour*, Hexagon 2612.11655v1 (2026)](https://hexagonmath.org/2612.11655v1). For the later clique criterion, cite the repository directly.
