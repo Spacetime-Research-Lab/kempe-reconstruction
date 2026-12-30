@@ -1,0 +1,353 @@
+30 December 2026 | Lean 4.37.1 | macOS arm64
+Local source verification before public packaging.
+Resource samples and project-internal labels omitted. Output grouped by verification stage.
+
+mathlib4 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+KempePilot.lean: OK
+KempeSlice.lean: OK
+KempeGap.lean: OK
+Spec.lean: OK
+KempeModel.lean: OK
+KempeNeighbors.lean: OK
+KempeEdges.lean: OK
+KempeCube.lean: OK
+KempePairs.lean: OK
+KempeComparison.lean: OK
+PaletteIndicators.lean: OK
+PaletteLower.lean: OK
+TransportAction.lean: OK
+TransportBridge.lean: OK
+TransportKernels.lean: OK
+TransportStatement.lean: OK
+DichotomyFibres.lean: OK
+DichotomyMeans.lean: OK
+Dichotomy.lean: OK
+MatchingBalance.lean: OK
+MatchingBijection.lean: OK
+MatchingMoves.lean: OK
+MatchingFactors.lean: OK
+MatchingProduct.lean: OK
+MatchingStatement.lean: OK
+PrimeCopies.lean: OK
+PrimeBox.lean: OK
+PrimeSquare.lean: OK
+PrimeStatement.lean: OK
+CellWeights.lean: OK
+CellPivot.lean: OK
+CellStatement.lean: OK
+CellOrbit.lean: OK
+PairCells.lean: OK
+PairTwoMoves.lean: OK
+PairBase.lean: OK
+PairForms.lean: OK
+PairRows.lean: OK
+PairColumns.lean: OK
+PairOrbit.lean: OK
+PairStatement.lean: OK
+MarkRule.lean: OK
+MarkGraph.lean: OK
+MarkTriangle.lean: OK
+MarkSquare.lean: OK
+MarkOwners.lean: OK
+MarkClasses.lean: OK
+MarkEdges.lean: OK
+MarkStatement.lean: OK
+MarkTransport.lean: OK
+Statement.lean: OK
+PaletteThreshold.lean: OK
+PaletteStatement.lean: OK
+FinishRoot.lean: OK
+FinishGlue.lean: OK
+FinishRegular.lean: OK
+FinishOrder.lean: OK
+FinishConnected.lean: OK
+FinishComparison.lean: OK
+FinishStatement.lean: OK
+FinishSpec.lean: OK
+FinishCertificate.lean: OK
+Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+'KempePilot.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePilot.unique_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePilot.indicator_laplacian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePilot.simultaneous_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePilot.spare_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePilot.two_colours' depends on axioms: [propext, Classical.choice, Quot.sound]
+def KempePilot.Reconstruction : Prop :=
+∀ {X Y : Type} [Finite X] [Finite Y] [Nonempty X] [Nonempty Y] (F : SimpleGraph X) (H : SimpleGraph Y) (m n : ℕ),
+  F.chromaticNumber < ↑m → H.chromaticNumber < ↑n → Nonempty (graph F m ≃g graph H n) → m = n ∧ Nonempty (F ≃g H)
+'KempeSlice.slice_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.lift_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.energy_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.slice_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.gap_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.mean_zero_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.transposition_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.transposition_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.transposition_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.action_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.action_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSlice.action_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeSpec.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeModel.dir_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeModel.flips_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeModel.neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeEdges.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeCube.affine_iff_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeCube.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeCube.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeCube.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeComparison.pair_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeComparison.lemma_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePalette.component_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePalette.centered_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePalette.distinguishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePalette.low_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePalette.threshold_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeTransport.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeTransport.kernels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeTransport.indicator_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeTransport.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeTransport.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeTransport.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeTransport.all_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.lemma_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeDichotomy.patch_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeDichotomy.depends_of_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeDichotomy.constant_of_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeDichotomy.mean_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeDichotomy.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeDichotomy.balanced_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.lemma_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.on_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.controls_of_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.has_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.project_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.lift_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.coord_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.lift_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.coords_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.cartesian_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.is_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.descend_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.descend_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMatching.factorIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.proposition_3_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePrime.tagged_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePrime.move_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePrime.mixed' depends on axioms: [propext, Quot.sound]
+'KempePrime.combine_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePrime.squareIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePrime.single_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePrime.no_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.corollary_3_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeCell.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeCell.boolean_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeCell.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeCell.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeCell.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeCell.cell_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.lemma_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeCell.orbit_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.orbit_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.carry_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.cell_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.edit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.recolour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.pull_neighbour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.vertex_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.mixed_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.row_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.row_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.col_edit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.distinct_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.source_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.target_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePair.column_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.regular_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.proposition_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.Mark.touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.Mark.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.other_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.block_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.isolated_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.single_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.has_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.index_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.index_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.spare_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.class_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.label_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.spare_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.force_colour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.only_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.edge_of_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.edge_to_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.lemma_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.mark_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.flag_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMark.row_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.lemma_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePalette.separates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePalette.proposition_2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePalette.iso_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempePalette.palette_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.proposition_2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.palette_of_component_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.spare_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.full_palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.iso_of_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.regular_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.regular_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.regular_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.conclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.rows_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.columns_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.connected_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.component_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.one_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeFinish.two_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HexagonSpec.Statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.exchange_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS clean build and transitive axiom checks
+replaying KempePilot
+replaying KempeSlice
+replaying KempeGap
+replaying Spec
+replaying KempeModel
+replaying KempeNeighbors
+replaying KempeEdges
+replaying KempeCube
+replaying KempePairs
+replaying KempeComparison
+replaying PaletteIndicators
+replaying PaletteLower
+replaying TransportAction
+replaying TransportKernels
+replaying TransportBridge
+replaying TransportStatement
+replaying DichotomyFibres
+replaying DichotomyMeans
+replaying Dichotomy
+replaying MatchingBalance
+replaying MatchingBijection
+replaying MatchingMoves
+replaying MatchingFactors
+replaying MatchingProduct
+replaying MatchingStatement
+replaying PrimeCopies
+replaying PrimeBox
+replaying PrimeSquare
+replaying PrimeStatement
+replaying CellWeights
+replaying CellPivot
+replaying CellStatement
+replaying CellOrbit
+replaying PairCells
+replaying PairTwoMoves
+replaying PairBase
+replaying PairForms
+replaying PairRows
+replaying PairColumns
+replaying PairOrbit
+replaying PairStatement
+replaying MarkRule
+replaying MarkGraph
+replaying MarkTriangle
+replaying MarkSquare
+replaying MarkOwners
+replaying MarkClasses
+replaying MarkEdges
+replaying MarkStatement
+replaying MarkTransport
+replaying Statement
+replaying PaletteThreshold
+replaying PaletteStatement
+replaying FinishRoot
+replaying FinishGlue
+replaying FinishRegular
+replaying FinishOrder
+replaying FinishConnected
+replaying FinishComparison
+replaying FinishStatement
+replaying FinishSpec
+replaying FinishCertificate
+PASS kernel replay of all 62 project modules
+
+ExtendGraph.lean: OK
+ExtendStatement.lean: OK
+MixedCertificate.lean: OK
+MixedCount.lean: OK
+MixedDefs.lean: OK
+MixedFactors.lean: OK
+MixedNecessary.lean: OK
+MixedRows.lean: OK
+MixedSpec.lean: OK
+MixedStatement.lean: OK
+MixedTwo.lean: OK
+MixedUnique.lean: OK
+'KempeMixed.clique_inj' does not depend on any axioms
+'KempeMixed.rows_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.connected_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.add_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.two_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.full_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.clique_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.numeric_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.forget_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.forget_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.attach_chromatic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.project_block' depends on axioms: [propext, Quot.sound]
+'KempeMixed.forget_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KempeMixed.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.theorem_7_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.theorem_7_1_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.theorem_7_1_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.theorem_7_1_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.palette_one_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.unique_of_no_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.one_spare_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HexagonSpec.SameSwaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HexagonSpec.MixedStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.same_swaps_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hexagon.certificate_7_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 12 new modules and transitive axiom checks
+replaying MixedDefs
+replaying MixedRows
+replaying MixedCount
+replaying MixedTwo
+replaying MixedFactors
+replaying MixedNecessary
+replaying ExtendGraph
+replaying ExtendStatement
+replaying MixedStatement
+replaying MixedUnique
+replaying MixedSpec
+replaying MixedCertificate
+PASS kernel replay of all 12 extension modules
+Changed.lean:22:4: error: Type mismatch
+PASS negative control replace k-1 by k
+Changed.lean:22:27: error: Application type mismatch: The argument
+PASS negative control allow a spare on the target
+Changed.lean:45:14: error: Application type mismatch: The argument
+PASS negative control exclude the smallest possible increase
