@@ -1,4 +1,8 @@
-import PairForms
+module
+
+public import PairForms
+
+@[expose] public section
 
 /-! One output permutation works on every edge, including when the
 target graph has a single vertex. -/

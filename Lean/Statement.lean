@@ -1,4 +1,8 @@
-import KempeComparison
+module
+
+public import KempeComparison
+
+@[expose] public section
 
 /-!
 Surface statement for Hexagon 2612.11655v1, Lemma 2.1.

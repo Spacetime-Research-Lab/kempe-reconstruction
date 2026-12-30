@@ -2,7 +2,7 @@
 
 Lean 4 formalization of [*Reconstructing a graph from Kempe swaps with one spare colour*](https://hexagonmath.org/2612.11655v1) by Maxim Tverdov, together with a subsequent result about competing graphs that have no spare colour.
 
-**Lean 4.37.1** · [Pinned mathlib](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf) · [Proof sources](Lean/) · [Verification record](verification.txt)
+**Lean 4.37.1** · [Pinned mathlib](https://github.com/leanprover-community/mathlib4/commit/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf) · [Proof sources](Lean/) · [Earlier verification record](verification.txt)
 
 ## Results
 
@@ -42,7 +42,18 @@ To reproduce a specific snapshot, check out its full commit hash with `git check
 
 The final declarations use only `propext`, `Classical.choice` and `Quot.sound`. Each negative control deliberately alters a temporary copy of a statement. Three type mismatch messages followed by the corresponding `PASS negative control` lines are expected. A successful run exits with code zero. See the [verification script](scripts/check.sh), [mutations](scripts/controls.sh) and [source hashes](SHA256SUMS).
 
-The [recorded run](verification.txt) covers the same 74 Lean source files before packaging. It used a fresh project build and cached mathlib on macOS arm64. These checks establish the formal propositions in the pinned environment. They do not establish priority or certify every claim in the surrounding exposition.
+The [recorded run](verification.txt) predates the public release and the module-system port. A second machine reproduced the [first public snapshot](https://github.com/Spacetime-Research-Lab/kempe-reconstruction/tree/926ae6835c7f45fe684cb3e543579796376e1356) with cached mathlib on macOS arm64. Both runs concern the earlier sources. Use the hashes and scripts at the selected commit for its own verification. These checks establish the formal propositions in the pinned environment. They do not establish priority or certify every claim in the surrounding exposition.
+
+## Comparing the two statements
+
+[Challenge.lean](Challenge.lean) imports only Mathlib. It gives a pointwise definition of an exchange, then states two targets. [Solution.lean](Solution.lean) supplies both proofs through the certificates above. The two deliberate `sorry` placeholders in the Challenge mark the questions for Comparator. Neither the Solution nor the 74 proof modules import the Challenge or contain placeholders.
+
+* `KempePalomar.reconstruction` compares arbitrary state graphs whose adjacency is exactly the exchange relation. The two palettes may have different sizes initially.
+* `KempePalomar.cliqueCriterion` uses a bijection preserving the exchange relation in both directions, equivalent to an isomorphism of state graphs. The palette size is fixed. The existence and order statements use the same universe for the two vertex types. The bound allows different universes.
+
+The [Comparator configuration](comparator.json) selects both targets. To check them, start from a fresh checkout on Linux with bubblewrap and the pinned Lean toolchain, then run `lake comparator --config comparator.json`. See [formalization.yaml](formalization.yaml) for the scope, mathematical sources and review history.
+
+A responsible maintainer may run [Palomar mechanical preflight](.github/workflows/palomar-preflight.yml) manually in GitHub Actions. Select the branch or tag to test and confirm the maintainer role. The workflow uses the exact commit of that ref. It does not submit or register the project. Keep the tested commit hash for any later submission.
 
 ## Attribution
 

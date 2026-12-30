@@ -3,4 +3,4 @@
 set -eu
 cd "$(dirname "$0")/.."
 export LEAN_NUM_THREADS=1
-sed -n 's/^import \(Mathlib\..*\)$/\1/p' Lean/*.lean | sort -u | xargs lake exe cache get
+sed -n 's/^public import \(Mathlib\..*\)$/\1/p' Lean/*.lean | sort -u | xargs lake exe cache get

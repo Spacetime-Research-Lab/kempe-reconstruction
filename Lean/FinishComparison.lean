@@ -1,6 +1,10 @@
-import FinishRoot
-import FinishConnected
-import MatchingStatement
+module
+
+public import FinishRoot
+public import FinishConnected
+public import MatchingStatement
+
+@[expose] public section
 
 /-! Project one chosen spare root to every matched factor. No choice of
 root on the other side, or compatibility with a reverse matching, is used. -/

@@ -1,4 +1,8 @@
-import CellOrbit
+module
+
+public import CellOrbit
+
+@[expose] public section
 
 /-!
 A colour pair witnesses a move. The isomorphism has no pair labels.

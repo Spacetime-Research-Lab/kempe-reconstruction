@@ -1,4 +1,8 @@
-import TransportStatement
+module
+
+public import TransportStatement
+
+@[expose] public section
 
 /-!
 A nonconstant Boolean palette orbit has interior mean. Integer differences

@@ -1,4 +1,8 @@
-import CellStatement
+module
+
+public import CellStatement
+
+@[expose] public section
 
 /-!
 Two prescribed images, transport of a cell label, and the two ways to

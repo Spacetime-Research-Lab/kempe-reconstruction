@@ -1,4 +1,8 @@
-import CellStatement
+module
+
+public import CellStatement
+
+@[expose] public section
 
 /-!
 Two elementary facts used in the column case of Proposition 4.2.

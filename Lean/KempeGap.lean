@@ -1,4 +1,9 @@
-import KempeSlice
+module
+
+public import KempeSlice
+public import Mathlib.Algebra.Module.Pi
+
+@[expose] public section
 
 /-!
 The transposition comparison on the symmetric group in Hexagon 2612.11655v1,

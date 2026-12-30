@@ -1,4 +1,8 @@
-import KempeGap
+module
+
+public import KempeGap
+
+@[expose] public section
 
 /-!
 A separate surface statement for the third comparison. Its text uses the

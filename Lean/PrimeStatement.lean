@@ -1,4 +1,8 @@
-import PrimeSquare
+module
+
+public import PrimeSquare
+
+@[expose] public section
 
 /-!
 Corollary 3.4 of Hexagon 2612.11655v1.

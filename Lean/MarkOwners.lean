@@ -1,5 +1,9 @@
-import MarkRule
-import MarkSquare
+module
+
+public import MarkRule
+public import MarkSquare
+
+@[expose] public section
 
 /-! Each marked neighbour has at least one indexing vertex. The sets of
 indices agree within a class and are disjoint across distinct classes. -/

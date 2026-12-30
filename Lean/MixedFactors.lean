@@ -1,6 +1,10 @@
-import MixedRows
-import MixedCount
-import FinishComparison
+module
+
+public import MixedRows
+public import MixedCount
+public import FinishComparison
+
+@[expose] public section
 
 /-! Use the first matching only. A target component of full chromatic
 number forces both a source clique and a strict local order increase. -/

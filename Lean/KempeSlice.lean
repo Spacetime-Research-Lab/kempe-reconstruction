@@ -1,9 +1,13 @@
-import Mathlib.GroupTheory.Perm.Fin
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.Group.Units.Equiv
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.GroupTheory.Perm.Fin
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.Group.Units.Equiv
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
+
+@[expose] public section
 
 /-!
 The fixed-image slice step in Lemma 2.1 of Hexagon 2612.11655v1.

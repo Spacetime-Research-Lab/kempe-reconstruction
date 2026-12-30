@@ -1,4 +1,8 @@
-import KempePilot
+module
+
+public import KempePilot
+
+@[expose] public section
 
 /-! A clique in the original graph, indexed by a finite set. Adjacency of
 all distinct indices forces injectivity by looplessness. -/

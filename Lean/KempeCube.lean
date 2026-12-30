@@ -1,4 +1,8 @@
-import KempeSlice
+module
+
+public import KempeSlice
+
+@[expose] public section
 
 /-!
 The cube comparison for commuting involutions. An inactive coordinate may

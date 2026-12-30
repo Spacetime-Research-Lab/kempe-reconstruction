@@ -1,4 +1,8 @@
-import PaletteStatement
+module
+
+public import PaletteStatement
+
+@[expose] public section
 
 /-! Restrict an unlabelled isomorphism to the component of a specified
 root. The two palettes can have different sizes at this stage. -/

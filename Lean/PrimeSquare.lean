@@ -1,5 +1,9 @@
-import PrimeBox
-import PrimeCopies
+module
+
+public import PrimeBox
+public import PrimeCopies
+
+@[expose] public section
 
 /-!
 The square of the chosen state component occurs as an entire state

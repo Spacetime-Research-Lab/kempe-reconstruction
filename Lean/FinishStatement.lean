@@ -1,4 +1,8 @@
-import FinishComparison
+module
+
+public import FinishComparison
+
+@[expose] public section
 
 /-! Theorem 1.1 of Hexagon 2612.11655v1 and the original pilot target. -/
 open SimpleGraph KempePilot KempeFinish

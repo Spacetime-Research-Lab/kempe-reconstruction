@@ -1,4 +1,8 @@
-import KempePilot
+module
+
+public import KempePilot
+
+@[expose] public section
 
 /-! Assemble spanning copies on matched components. On finite graphs,
 two such copies in opposite directions force an isomorphism. -/

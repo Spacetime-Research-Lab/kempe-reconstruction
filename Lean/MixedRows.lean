@@ -1,5 +1,9 @@
-import MixedDefs
-import FinishConnected
+module
+
+public import MixedDefs
+public import FinishConnected
+
+@[expose] public section
 
 /-! A family of marked moves through a common target vertex.
 Neither the supports nor the colour pairs label the state isomorphism. -/

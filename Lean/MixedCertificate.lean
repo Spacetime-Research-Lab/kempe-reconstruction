@@ -1,6 +1,10 @@
-import FinishCertificate
-import MixedStatement
-import MixedSpec
+module
+
+public import FinishCertificate
+public import MixedStatement
+public import MixedSpec
+
+@[expose] public section
 
 /-! Check the whole criterion against the external exchange relation. -/
 open SimpleGraph KempePilot HexagonSpec

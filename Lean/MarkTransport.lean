@@ -1,5 +1,9 @@
-import MarkStatement
-import PairRows
+module
+
+public import MarkStatement
+public import PairRows
+
+@[expose] public section
 
 /-! The same isomorphism as in the row case transports the binary mark
 in both directions. This gives the class graph comparison in Section 6. -/

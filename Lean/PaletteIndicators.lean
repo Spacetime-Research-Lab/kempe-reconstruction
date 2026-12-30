@@ -1,6 +1,10 @@
-import KempePilot
-import KempeEdges
-import KempeModel
+module
+
+public import KempePilot
+public import KempeEdges
+public import KempeModel
+
+@[expose] public section
 
 /-!
 Hexagon 2612.11655v1, Proposition 2.2, upper bound.

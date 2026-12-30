@@ -1,4 +1,8 @@
-import KempeModel
+module
+
+public import KempeModel
+
+@[expose] public section
 
 /-!
 Enumeration of the unlabelled neighbours supported in a region.

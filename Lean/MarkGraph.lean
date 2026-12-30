@@ -1,4 +1,8 @@
-import KempePilot
+module
+
+public import KempePilot
+
+@[expose] public section
 
 /-! The reconstruction uses only a graph, a root and a binary edge mark.
 The adjacency inside the neighbourhood is the original adjacency. -/

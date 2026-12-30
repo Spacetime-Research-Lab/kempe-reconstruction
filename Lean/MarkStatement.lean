@@ -1,4 +1,8 @@
-import MarkEdges
+module
+
+public import MarkEdges
+
+@[expose] public section
 
 /-! Lemma 5.1 of Hexagon 2612.11655v1. -/
 open SimpleGraph KempePilot KempeModel KempeMark

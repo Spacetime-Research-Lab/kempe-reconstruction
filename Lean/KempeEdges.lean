@@ -1,4 +1,8 @@
-import KempeSlice
+module
+
+public import KempeSlice
+
+@[expose] public section
 
 /-!
 Comparison for a finite symmetric relation and any symmetric subrelation.

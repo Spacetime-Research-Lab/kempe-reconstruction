@@ -1,5 +1,9 @@
-import FinishSpec
-import FinishStatement
+module
+
+public import FinishSpec
+public import FinishStatement
+
+@[expose] public section
 
 /-! Relate the independent component-membership rule to the pilot move
 and bind the checked theorem to the separate mathlib-only statement. -/

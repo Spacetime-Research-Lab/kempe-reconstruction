@@ -1,4 +1,8 @@
-import FinishGlue
+module
+
+public import FinishGlue
+
+@[expose] public section
 
 /-! Order comparison with the equality case retained. Each use of this
 argument has its own matching of the original connected components. -/

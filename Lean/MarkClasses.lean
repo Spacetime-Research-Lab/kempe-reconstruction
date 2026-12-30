@@ -1,5 +1,9 @@
-import MarkGraph
-import MarkOwners
+module
+
+public import MarkGraph
+public import MarkOwners
+
+@[expose] public section
 
 /-! Choose one distinct indexing vertex per class. The choice never
 enters the graph definition. No palette size or connectivity bound. -/

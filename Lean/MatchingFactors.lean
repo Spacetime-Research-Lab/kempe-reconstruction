@@ -1,4 +1,8 @@
-import MatchingMoves
+module
+
+public import MatchingMoves
+
+@[expose] public section
 
 /-!
 The coordinate of a global state is a state of the Kempe graph on the

@@ -1,5 +1,9 @@
-import CellPivot
-import CellWeights
+module
+
+public import CellPivot
+public import CellWeights
+
+@[expose] public section
 
 /-!
 Hexagon 2612.11655v1, Lemma 4.1. At least three symbols are in scope

@@ -1,5 +1,9 @@
-import MixedStatement
-import FinishStatement
+module
+
+public import MixedStatement
+public import FinishStatement
+
+@[expose] public section
 
 /-! The one-spare boundary against competitors whose palette size and
 chromatic number are both unknown. -/

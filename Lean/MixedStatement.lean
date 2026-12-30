@@ -1,5 +1,9 @@
-import MixedNecessary
-import ExtendStatement
+module
+
+public import MixedNecessary
+public import ExtendStatement
+
+@[expose] public section
 
 /-! Proposed Theorem 7.1. The target has no spare. All edges are
 unlabelled. Neither the originals nor their state graphs need be connected. -/

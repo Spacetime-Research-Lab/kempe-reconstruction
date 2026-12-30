@@ -1,4 +1,8 @@
-import PaletteLower
+module
+
+public import PaletteLower
+
+@[expose] public section
 
 /-!
 Preservation of Kempe adjacency by the palette action on a union of base

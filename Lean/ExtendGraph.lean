@@ -1,4 +1,8 @@
-import MixedDefs
+module
+
+public import MixedDefs
+
+@[expose] public section
 
 /-! Attach any number of independent vertices to exactly the chosen clique.
 Restriction to the old vertices is a bijection on proper colourings. -/

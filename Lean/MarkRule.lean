@@ -1,4 +1,8 @@
-import PairBase
+module
+
+public import PairBase
+
+@[expose] public section
 
 /-! The binary mark on edges and its pointwise consequences. -/
 open SimpleGraph KempePilot KempePair KempeModel

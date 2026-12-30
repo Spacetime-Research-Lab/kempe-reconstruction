@@ -1,5 +1,9 @@
-import PairOrbit
-import MarkSquare
+module
+
+public import PairOrbit
+public import MarkSquare
+
+@[expose] public section
 
 /-! Free palette orbits omit at most one colour. In a transitive orbit
 with a spare colour, singleton moves force the original graph to be complete. -/

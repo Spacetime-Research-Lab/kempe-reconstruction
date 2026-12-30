@@ -1,4 +1,8 @@
-import KempeGap
+module
+
+public import KempeGap
+
+@[expose] public section
 
 /-!
 If a zero assignment stays zero after swapping a fixed pivot with

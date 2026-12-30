@@ -1,5 +1,9 @@
-import PairBase
-import PairCells
+module
+
+public import PairBase
+public import PairCells
+
+@[expose] public section
 
 /-! The image label is constant along state walks. The type is constant
 along walks of the underlying connected target graph. -/
