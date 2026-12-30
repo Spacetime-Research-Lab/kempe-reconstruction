@@ -1,5 +1,9 @@
-import MixedTwo
-import MixedFactors
+module
+
+public import MixedTwo
+public import MixedFactors
+
+@[expose] public section
 
 /-! Unrestricted targets. This covers every finite vertex type, including
 those in a different universe from the source. -/

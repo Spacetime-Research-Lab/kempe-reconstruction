@@ -1,4 +1,8 @@
-import MatchingFactors
+module
+
+public import MatchingFactors
+
+@[expose] public section
 
 /-!
 The component of states is the full Cartesian product of its factors.

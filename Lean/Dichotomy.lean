@@ -1,5 +1,9 @@
-import DichotomyFibres
-import DichotomyMeans
+module
+
+public import DichotomyFibres
+public import DichotomyMeans
+
+@[expose] public section
 
 /-!
 Hexagon 2612.11655v1, Lemma 3.2. The alternative is exclusive for the

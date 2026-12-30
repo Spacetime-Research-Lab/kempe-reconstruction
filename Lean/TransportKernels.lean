@@ -1,5 +1,9 @@
-import TransportAction
-import PaletteIndicators
+module
+
+public import TransportAction
+public import PaletteIndicators
+
+@[expose] public section
 
 /-!
 The simultaneous kernel conditions at the start of Section 3.

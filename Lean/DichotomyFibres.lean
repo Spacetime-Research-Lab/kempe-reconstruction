@@ -1,4 +1,8 @@
-import TransportStatement
+module
+
+public import TransportStatement
+
+@[expose] public section
 
 /-!
 Fix a colouring on a closed region and project a Kempe walk to its

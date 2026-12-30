@@ -1,5 +1,9 @@
-import MarkTriangle
-import PairBase
+module
+
+public import MarkTriangle
+public import PairBase
+
+@[expose] public section
 
 /-! Singleton recolourings and a marked square at an unused colour. -/
 open SimpleGraph KempePilot KempePair

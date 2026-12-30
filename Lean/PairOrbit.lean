@@ -1,4 +1,8 @@
-import PairColumns
+module
+
+public import PairColumns
+
+@[expose] public section
 
 /-! A bijective orbit map at every state expresses transitivity and
 freeness together. Transport to the target uses conjugation and inversion. -/

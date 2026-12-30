@@ -1,5 +1,9 @@
-import KempePilot
-import Mathlib.GroupTheory.Perm.Sign
+module
+
+public import KempePilot
+public import Mathlib.GroupTheory.Perm.Sign
+
+@[expose] public section
 
 /-!
 Local palette actions on a state component.

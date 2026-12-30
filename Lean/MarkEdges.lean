@@ -1,4 +1,8 @@
-import MarkClasses
+module
+
+public import MarkClasses
+
+@[expose] public section
 
 /-! A non-root completion on two marked edges would force the
 marked colour at both endpoints of an original edge. -/

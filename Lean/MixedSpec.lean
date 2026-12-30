@@ -1,4 +1,8 @@
-import FinishSpec
+module
+
+public import FinishSpec
+
+@[expose] public section
 
 /-! The proposed extension stated solely with the mathlib-only exchange
 rule from FinishSpec, an ordinary equivalence of colourings and a finite

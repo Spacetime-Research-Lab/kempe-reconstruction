@@ -1,4 +1,8 @@
-import KempePairs
+module
+
+public import KempePairs
+
+@[expose] public section
 
 /-!
 Hexagon 2612.11655v1, Lemma 2.1. All operators below act on one connected

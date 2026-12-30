@@ -1,4 +1,8 @@
-import FinishOrder
+module
+
+public import FinishOrder
+
+@[expose] public section
 
 /-! Aggregate component-wise inequalities with strictness retained. -/
 open SimpleGraph Finset

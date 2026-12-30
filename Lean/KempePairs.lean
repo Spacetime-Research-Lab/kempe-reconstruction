@@ -1,7 +1,11 @@
-import KempeCube
-import KempeNeighbors
-import KempeEdges
-import Spec
+module
+
+public import KempeCube
+public import KempeNeighbors
+public import KempeEdges
+public import Spec
+
+@[expose] public section
 
 /-!
 Bridge the ordered transposition sum to the colour pairs of the state graph.

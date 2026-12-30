@@ -1,4 +1,8 @@
-import KempeGap
+module
+
+public import KempeGap
+
+@[expose] public section
 
 /-!
 At a zero of the Boolean function, the transposition equation of Lemma 2.1

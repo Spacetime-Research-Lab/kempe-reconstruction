@@ -1,4 +1,8 @@
-import Dichotomy
+module
+
+public import Dichotomy
+
+@[expose] public section
 
 /-!
 A change under the palette action forces every colour at a target vertex

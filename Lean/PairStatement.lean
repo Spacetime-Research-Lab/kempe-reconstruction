@@ -1,5 +1,9 @@
-import PairOrbit
-import PairRows
+module
+
+public import PairOrbit
+public import PairRows
+
+@[expose] public section
 
 /-! Proposition 4.2 of Hexagon 2612.11655v1. -/
 open Equiv SimpleGraph KempePilot KempeModel KempePalette KempeMatching KempePair

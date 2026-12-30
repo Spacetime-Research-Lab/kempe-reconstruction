@@ -1,4 +1,8 @@
-import MatchingStatement
+module
+
+public import MatchingStatement
+
+@[expose] public section
 
 /-!
 A nontrivial Cartesian factorisation gives an automorphism of the square

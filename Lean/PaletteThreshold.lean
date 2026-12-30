@@ -1,5 +1,9 @@
-import PaletteLower
-import PaletteIndicators
+module
+
+public import PaletteLower
+public import PaletteIndicators
+
+@[expose] public section
 
 /-!
 The separating threshold and its invariance under an isomorphism of two

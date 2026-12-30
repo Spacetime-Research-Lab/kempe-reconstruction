@@ -1,4 +1,8 @@
-import ExtendGraph
+module
+
+public import ExtendGraph
+
+@[expose] public section
 
 /-! Projection preserves all Kempe edges. The old vertices of a component
 remain connected because paths through the new vertices only join members

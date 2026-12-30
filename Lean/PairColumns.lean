@@ -1,5 +1,9 @@
-import PairForms
-import PairTwoMoves
+module
+
+public import PairForms
+public import PairTwoMoves
+
+@[expose] public section
 
 /-! Realise both endpoint moves in the target state component and
 pull them back. Adjacent labels differ, forcing common relabellings. -/

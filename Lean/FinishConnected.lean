@@ -1,7 +1,11 @@
-import FinishRegular
-import FinishOrder
-import PairStatement
-import MarkTransport
+module
+
+public import FinishRegular
+public import FinishOrder
+public import PairStatement
+public import MarkTransport
+
+@[expose] public section
 
 /-! Compare the two connected originals of a single factor. Only the
 source root must omit a colour, even when the vertex counts are equal. -/

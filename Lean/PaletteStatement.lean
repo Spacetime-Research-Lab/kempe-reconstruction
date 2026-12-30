@@ -1,4 +1,8 @@
-import PaletteThreshold
+module
+
+public import PaletteThreshold
+
+@[expose] public section
 
 /-!
 Proposition 2.2 of Hexagon 2612.11655v1 in terms of the adjacency of the

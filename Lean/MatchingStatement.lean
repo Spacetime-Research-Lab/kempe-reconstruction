@@ -1,5 +1,9 @@
-import MatchingBijection
-import MatchingProduct
+module
+
+public import MatchingBijection
+public import MatchingProduct
+
+@[expose] public section
 
 /-!
 Descend the isomorphism to actual Kempe state components of the induced

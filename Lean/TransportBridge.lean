@@ -1,4 +1,8 @@
-import TransportKernels
+module
+
+public import TransportKernels
+
+@[expose] public section
 
 /-!
 The antipode reverses a cube edge difference. On the cell span this forces

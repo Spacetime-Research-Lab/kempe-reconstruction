@@ -1,5 +1,9 @@
-import CellStatement
-import MatchingStatement
+module
+
+public import CellStatement
+public import MatchingStatement
+
+@[expose] public section
 
 /-!
 Application at the start of Section 4. The graph hypotheses themselves

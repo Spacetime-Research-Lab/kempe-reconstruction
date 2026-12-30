@@ -1,4 +1,8 @@
-import KempePilot
+module
+
+public import KempePilot
+
+@[expose] public section
 
 /-! Every triangle of Kempe moves changes a single common vertex.
 The third edge of the triangle need not be marked. -/

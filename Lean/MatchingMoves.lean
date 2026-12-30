@@ -1,4 +1,8 @@
-import Dichotomy
+module
+
+public import Dichotomy
+
+@[expose] public section
 
 /-!
 A Kempe move projects to an edge or equality on an original component.

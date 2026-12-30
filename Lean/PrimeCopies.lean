@@ -1,4 +1,8 @@
-import MatchingStatement
+module
+
+public import MatchingStatement
+
+@[expose] public section
 
 /-!
 Two disjoint copies, with the Boolean tag identifying the copy.

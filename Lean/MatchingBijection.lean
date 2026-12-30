@@ -1,4 +1,8 @@
-import MatchingBalance
+module
+
+public import MatchingBalance
+
+@[expose] public section
 
 /-!
 One controlled component per source, in each direction, suffices.

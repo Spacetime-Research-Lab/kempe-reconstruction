@@ -1,4 +1,8 @@
-import MixedCount
+module
+
+public import MixedCount
+
+@[expose] public section
 
 /-! The two-colour case of the mixed-spare bound. Restricting a proper
 two-colouring to one vertex per component is injective. No connectedness

@@ -1,4 +1,8 @@
-import KempeComparison
+module
+
+public import KempeComparison
+
+@[expose] public section
 
 /-!
 Proposition 2.2, lower bound. A translate difference of an eigenfunction

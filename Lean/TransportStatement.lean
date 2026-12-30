@@ -1,4 +1,8 @@
-import TransportBridge
+module
+
+public import TransportBridge
+
+@[expose] public section
 
 /-!
 Hexagon 2612.11655v1, Lemma 3.1. The isomorphism is between two individual
